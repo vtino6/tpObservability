@@ -1,0 +1,32 @@
+{
+  "userId" : 2,
+  "userInfo" : {
+    "id" : 2,
+    "name" : "Bob Researcher",
+    "age" : 35,
+    "email" : "bob@example.com",
+    "password" : "pass123"
+  },
+  "profileType" : "READ_HEAVY",
+  "statistics" : {
+    "totalOperations" : 134,
+    "readOperations" : 128,
+    "writeOperations" : 6,
+    "searchOperations" : 0,
+    "readWriteRatio" : 21.333333333333332,
+    "mostExpensiveProductSearched" : 45.0,
+    "averageProductPriceSearched" : 27.625,
+    "mostFrequentOperation" : "getProductById",
+    "firstActivity" : "2025-12-22T17:38:45",
+    "lastActivity" : "2025-12-22T18:50:47",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 44,
+    "getUserById" : 6,
+    "updateProduct" : 6,
+    "getProductById" : 78
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

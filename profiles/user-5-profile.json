@@ -1,0 +1,33 @@
+{
+  "userId" : 5,
+  "userInfo" : {
+    "id" : 5,
+    "name" : "Eve Curator",
+    "age" : 38,
+    "email" : "eve@example.com",
+    "password" : "pass123"
+  },
+  "profileType" : "WRITE_HEAVY",
+  "statistics" : {
+    "totalOperations" : 128,
+    "readOperations" : 12,
+    "writeOperations" : 116,
+    "searchOperations" : 0,
+    "readWriteRatio" : 0.10344827586206896,
+    "mostExpensiveProductSearched" : 55.0,
+    "averageProductPriceSearched" : 37.14754098360656,
+    "mostFrequentOperation" : "addProduct",
+    "firstActivity" : "2025-12-22T17:38:45",
+    "lastActivity" : "2025-12-22T18:50:47",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getUserById" : 6,
+    "updateProduct" : 30,
+    "addProduct" : 62,
+    "deleteProduct" : 24,
+    "getProductById" : 6
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

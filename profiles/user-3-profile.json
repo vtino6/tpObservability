@@ -1,0 +1,32 @@
+{
+  "userId" : 3,
+  "userInfo" : {
+    "id" : 3,
+    "name" : "Charlie Cataloguer",
+    "age" : 42,
+    "email" : "charlie@example.com",
+    "password" : "pass123"
+  },
+  "profileType" : "READ_HEAVY",
+  "statistics" : {
+    "totalOperations" : 128,
+    "readOperations" : 122,
+    "writeOperations" : 6,
+    "searchOperations" : 0,
+    "readWriteRatio" : 20.333333333333332,
+    "mostExpensiveProductSearched" : 45.0,
+    "averageProductPriceSearched" : 33.0,
+    "mostFrequentOperation" : "getProductById",
+    "firstActivity" : "2025-12-22T17:38:45",
+    "lastActivity" : "2025-12-22T18:50:47",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 50,
+    "getUserById" : 6,
+    "addProduct" : 6,
+    "getProductById" : 66
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

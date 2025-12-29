@@ -1,0 +1,32 @@
+{
+  "userId" : 101,
+  "userInfo" : {
+    "id" : 101,
+    "name" : "NewUser1",
+    "age" : 25,
+    "email" : "newuser1@test.com",
+    "password" : "pass123"
+  },
+  "profileType" : "BALANCED",
+  "statistics" : {
+    "totalOperations" : 4,
+    "readOperations" : 2,
+    "writeOperations" : 2,
+    "searchOperations" : 0,
+    "readWriteRatio" : 1.0,
+    "mostExpensiveProductSearched" : null,
+    "averageProductPriceSearched" : null,
+    "mostFrequentOperation" : "getAllProducts",
+    "firstActivity" : "2025-12-22T19:47:02",
+    "lastActivity" : "2025-12-22T19:47:32",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 1,
+    "createUser" : 1,
+    "deleteProduct" : 1,
+    "getProductById" : 1
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

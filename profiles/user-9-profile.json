@@ -1,0 +1,34 @@
+{
+  "userId" : 9,
+  "userInfo" : {
+    "id" : 9,
+    "name" : "Iris Explorer",
+    "age" : 29,
+    "email" : "iris@example.com",
+    "password" : "pass123"
+  },
+  "profileType" : "READ_HEAVY",
+  "statistics" : {
+    "totalOperations" : 128,
+    "readOperations" : 86,
+    "writeOperations" : 42,
+    "searchOperations" : 0,
+    "readWriteRatio" : 2.0476190476190474,
+    "mostExpensiveProductSearched" : 24.0,
+    "averageProductPriceSearched" : 19.181818181818183,
+    "mostFrequentOperation" : "getProductById",
+    "firstActivity" : "2025-12-22T17:38:45",
+    "lastActivity" : "2025-12-22T18:50:47",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 32,
+    "getUserById" : 6,
+    "updateProduct" : 12,
+    "addProduct" : 24,
+    "deleteProduct" : 6,
+    "getProductById" : 48
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

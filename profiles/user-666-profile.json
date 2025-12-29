@@ -1,0 +1,29 @@
+{
+  "userId" : 666,
+  "userInfo" : {
+    "id" : 666,
+    "name" : "pan",
+    "age" : 21,
+    "email" : "hi@gmail.com",
+    "password" : "1234"
+  },
+  "profileType" : "READ_HEAVY",
+  "statistics" : {
+    "totalOperations" : 1,
+    "readOperations" : 1,
+    "writeOperations" : 0,
+    "searchOperations" : 0,
+    "readWriteRatio" : 1.7976931348623157E308,
+    "mostExpensiveProductSearched" : null,
+    "averageProductPriceSearched" : null,
+    "mostFrequentOperation" : "getAllProducts",
+    "firstActivity" : "2025-12-22T20:55:03",
+    "lastActivity" : "2025-12-22T20:55:03",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 1
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}

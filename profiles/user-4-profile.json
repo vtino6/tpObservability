@@ -1,0 +1,33 @@
+{
+  "userId" : 4,
+  "userInfo" : {
+    "id" : 4,
+    "name" : "Diana Supplier",
+    "age" : 30,
+    "email" : "diana@example.com",
+    "password" : "pass123"
+  },
+  "profileType" : "WRITE_HEAVY",
+  "statistics" : {
+    "totalOperations" : 128,
+    "readOperations" : 12,
+    "writeOperations" : 116,
+    "searchOperations" : 0,
+    "readWriteRatio" : 0.10344827586206896,
+    "mostExpensiveProductSearched" : 25.0,
+    "averageProductPriceSearched" : 18.348837209302324,
+    "mostFrequentOperation" : "addProduct",
+    "firstActivity" : "2025-12-22T17:38:45",
+    "lastActivity" : "2025-12-22T18:50:47",
+    "activeDays" : 1
+  },
+  "operationBreakdown" : {
+    "getAllProducts" : 6,
+    "getUserById" : 6,
+    "updateProduct" : 30,
+    "addProduct" : 74,
+    "deleteProduct" : 12
+  },
+  "profileGeneratedAt" : "2025-12-29T09:59:29",
+  "profileVersion" : "1.0"
+}
